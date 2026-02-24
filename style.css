@@ -1,0 +1,575 @@
+:root {
+  --dark: #19191b;
+  --grey: #696871;
+  --purple: #5454d4;
+  --orenge: #ff7143;
+}
+
+html {
+  scroll-padding: 150px;
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+}
+
+main {
+  margin-top: 141px;
+}
+
+.header {
+  padding-block: 30px;
+  position: fixed;
+  width: 100%;
+  background-color: white;
+  z-index: 999;
+  top: 0;
+}
+
+[class*="_conteiner"],
+[class*="_container"],
+.copr {
+  max-width: 1069.9px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+.header_nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header_list {
+  display: flex;
+  list-style: none;
+  gap: 49px;
+}
+
+.header_list-link {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -0.47px;
+  color: var(--grey);
+  transition: color 0.3s;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.header_list-link.active {
+  color: var(--dark);
+  border-bottom: 2px solid var(--purple);
+  padding-bottom: 10px;
+}
+
+.header_list-link:hover {
+  color: var(--dark);
+}
+
+.header_button,
+.hero_button {
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.53px;
+  color: white;
+  padding: 19px 59px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.header_button {
+  background-color: var(--orenge);
+}
+
+.header_button:hover,
+.hero_button:hover {
+  opacity: 70%;
+}
+
+.hero {
+  padding-block: 70px;
+}
+
+.hero_container {
+  position: relative;
+}
+
+.hero_img {
+  position: absolute;
+  top: 0;
+  right: -75px;
+  max-width: 500px;
+  width: 100%;
+}
+
+.hero_title {
+  font-weight: 700;
+  font-size: 80px;
+  letter-spacing: -2.5px;
+  color: var(--dark);
+  line-height: 77px;
+}
+
+.hero_content {
+  max-width: 423px;
+  padding-block: 92px;
+}
+
+.hero_desc {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  letter-spacing: -0.63px;
+  color: var(--grey);
+  line-height: 30px;
+  margin-top: 30px;
+}
+
+.hero_buttons {
+  margin-top: 50px;
+  display: flex;
+  gap: 40px;
+}
+
+.hero_button {
+  background: var(--purple);
+}
+
+.hero_scroll {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e7e7e7;
+  border-radius: 100%;
+}
+
+.copr {
+  padding-block: 30px;
+}
+
+.copr_list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.features {
+  padding-block: 120px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.feature_content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 459px;
+}
+
+.feature_title {
+  font-weight: 700;
+  font-size: 50px;
+  letter-spacing: -1.56px;
+  color: var(--dark);
+  line-height: 57px;
+}
+
+.feature_desc {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  letter-spacing: -0.63px;
+  color: var(--grey);
+  line-height: 30px;
+}
+
+.feature_link {
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.53px;
+  color: var(--purple);
+}
+
+.feature_link:hover {
+  text-decoration: underline;
+}
+
+.mini_container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 74px;
+}
+
+.mini-f {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  text-align: center;
+}
+
+.mini_header {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.mini_title {
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: -0.75px;
+  color: var(--dark);
+  line-height: 36px;
+}
+
+.mini_desc {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  letter-spacing: -0.5px;
+  color: var(--grey);
+  line-height: 24px;
+}
+
+.mini_img {
+  height: 97px;
+}
+
+.subs {
+  padding-block: 118px 158px;
+}
+
+.subs_container {
+  display: flex;
+  flex-direction: column;
+  gap: 82px;
+}
+
+.subs_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.subs_title {
+  font-weight: 700;
+  font-size: 60px;
+  letter-spacing: -1.88px;
+  color: var(--dark);
+  line-height: 70px;
+}
+
+.subs_tabs {
+  display: flex;
+  border-block: 5px solid #f7f7fb;
+  border-inline: 5px solid #f7f7fb;
+  border-radius: 10px;
+}
+
+.subs_tab,
+.subs_tab_active {
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: -0.5px;
+  border: none;
+  background-color: #f7f7fb;
+  padding: 17px 56px;
+  border-radius: 0 10px 10px 0;
+  cursor: pointer;
+}
+
+.subs_tab_active {
+  color: white;
+  background: var(--purple);
+  border-radius: 10px 0 0 10px;
+}
+
+.subs_plans {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 17px;
+}
+
+.subs_plan {
+  padding: 34px 23px 27px;
+  background: #f8f8f8;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.s_t {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.56px;
+  color: var(--grey);
+  line-height: 28px;
+}
+
+.s_t_p {
+  font-weight: 700;
+  font-size: 60px;
+  letter-spacing: -1.03px;
+  color: var(--dark);
+  line-height: 56px;
+  margin-top: 22px;
+}
+
+.s_t_f {
+  font-weight: 400;
+  font-size: 17px;
+  letter-spacing: -0.53px;
+  color: var(--grey);
+  line-height: 50px;
+  font-family: "Mulish", sans-serif;
+  padding-top: 28px;
+}
+
+.s_t_b {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background: white;
+  border-radius: 10px;
+  padding-block: 19px;
+  margin-top: 36px;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.53px;
+  color: var(--purple);
+}
+
+.s_t_p span {
+  font-size: 28px;
+}
+
+.subs_plan.active {
+  background: var(--orenge);
+}
+
+.subs_plan.active .s_t {
+  color: rgba(255, 255, 255, 70%);
+}
+
+.subs_plan.active .s_t_p,
+.subs_plan.active .s_t_f,
+.subs_plan.active .s_t_b {
+  color: white;
+}
+
+.subs_plan.active .s_t_b {
+  background: #9f3919;
+}
+
+/* ========== АДАПТАЦІЯ ========== */
+
+/* Планшети (до 1024px) */
+@media (max-width: 1024px) {
+  .hero_img {
+    right: 0;
+    max-width: 400px;
+  }
+
+  .hero_title {
+    font-size: 60px;
+    line-height: 65px;
+  }
+
+  .hero_content {
+    max-width: 350px;
+    padding-block: 60px;
+  }
+
+  .feature {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .feature_content {
+    align-items: center;
+  }
+
+  .feature_img {
+    max-width: 400px;
+    width: 100%;
+  }
+
+  .mini_container {
+    gap: 40px;
+  }
+
+  .subs_title {
+    font-size: 48px;
+    line-height: 58px;
+  }
+
+  .subs_plans {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+
+  .s_t_p {
+    font-size: 48px;
+    line-height: 52px;
+  }
+}
+
+/* Мобільні пристрої (до 768px) */
+@media (max-width: 768px) {
+  main {
+    margin-top: 100px;
+  }
+
+  .header_nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .header_list {
+    order: 3;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero_img {
+    position: static;
+    margin-top: 30px;
+  }
+
+  .hero_content {
+    max-width: 100%;
+    padding-block: 40px;
+    text-align: center;
+  }
+
+  .hero_title {
+    font-size: 44px;
+    line-height: 50px;
+  }
+
+  .hero_desc {
+    font-size: 18px;
+  }
+
+  .hero_buttons {
+    justify-content: center;
+  }
+
+  .copr_list {
+    justify-content: center;
+  }
+
+  .features {
+    padding-block: 60px;
+  }
+
+  .feature_title {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .feature_desc {
+    font-size: 18px;
+  }
+
+  .mini_container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .subs_header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .subs_title {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .subs_tab,
+  .subs_tab_active {
+    padding: 12px 30px;
+  }
+
+  .subs_plans {
+    grid-template-columns: 1fr;
+  }
+
+  .s_t_p {
+    font-size: 48px;
+  }
+
+  .subs {
+    padding-block: 60px 80px;
+  }
+}
+
+/* Дуже малі екрани (до 480px) */
+@media (max-width: 480px) {
+  .header_button,
+  .hero_button {
+    padding: 15px 30px;
+    font-size: 16px;
+  }
+
+  .hero_title {
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .hero_buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .feature_img {
+    max-width: 280px;
+  }
+
+  .subs_tabs {
+    width: 100%;
+  }
+
+  .subs_tab,
+  .subs_tab_active {
+    flex: 1;
+    padding: 12px 0;
+    text-align: center;
+  }
+
+  .s_t_p {
+    font-size: 40px;
+  }
+
+  .s_t_p span {
+    font-size: 20px;
+  }
+}
